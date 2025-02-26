@@ -1,62 +1,34 @@
-<h2>Meeting Minutes</h2>
-    <p><strong>Date/Location:</strong> 26-Feb-2025, Google Meeting (Online)</p>
-    <p><strong>Attendees:</strong></p>
-    <ul>
-        <li>Fahima Jinnurine Sami (JS)</li>
-        <li>Ramisha Tahsin (RT)</li>
-        <li>Abdus Samad Sunny (AS)</li>
-        <li>S. M Karimul Hassan (dK)</li>
-        <li>Jihan Bakshi (JB)</li>
-    </ul>
-    <p><strong>Start Time:</strong> 8:00 PM</p>
-    <p><strong>End Time:</strong> 9:00 PM</p>
-    
-    <h3>Decisions</h3>
-    <ul>
-        <li>Finalized project name.</li>
-        <li>Confirmed technology stack:
-            <ul>
-                <li><strong>Frontend:</strong> HTML, CSS, JavaScript, Tailwind CSS.</li>
-                <li><strong>Backend:</strong> PHP.</li>
-                <li><strong>Database:</strong> MySQL.</li>
-            </ul>
-        </li>
-        <li>Discussed core webpage functionalities and decided how they will be implemented.</li>
-      
-    </ul>
+# Meeting Minutes
 
-    <h3>Actions</h3>
-<ul>
-    <li><strong>Set up project management:</strong> Create GitHub repository and Trello board</li>
-    <li><strong>Establish initial codebase:</strong> Push first commit</li>
-   
-</ul>
-    
+**Date/Location:** 26-Feb-2025, Google Meeting (Online)
 
-<table>
-    <tr>
-        <th>Action</th>
-        <th>Allocated Team Member(s)</th>
-        <th>Deadline</th>
-    </tr>
-    <tr>
-        <td><strong>Set up project management:</strong> Create GitHub repository and Trello board</td>
-        <td>AS, dK</td>
-        <td>26-Feb-2025</td>
-    </tr>
-    <tr>
-        <td><strong>Establish initial codebase:</strong> Push first commit</td>
-        <td>AS, dK</td>
-        <td>26-Feb-2025</td>
-    </tr>
-    <tr>
-        <td><strong>Define project scope:</strong> Document user stories and webpage functionalities</td>
-        <td>RT, JB</td>
-        <td>27-Feb-2025</td>
-    </tr>
-    <tr>
-        <td><strong>Draft and finalize webpage functionalities</strong></td>
-        <td>JS, dK</td>
-        <td>28-Feb-2025</td>
-    </tr>
-</table>
+## Attendees
+- Fahima Jinnurine Sami (JS)
+- Ramisha Tahsin (RT)
+- Abdus Samad Sunny (AS)
+- S. M Karimul Hassan (dK)
+- Jihan Bakshi (JB)
+
+**Start Time:** 8:00 PM  
+**End Time:** 9:00 PM  
+
+## Decisions
+- Finalized project name.
+- Confirmed technology stack:
+  - **Frontend:** HTML, CSS, JavaScript, Tailwind CSS.
+  - **Backend:** PHP.
+  - **Database:** MySQL.
+- Discussed core webpage functionalities and decided how they will be implemented.
+
+## Actions
+- **Set up project management:** Create GitHub repository and Trello board
+- **Establish initial codebase:** Push first commit
+
+## Task Allocation
+
+| Action | Allocated Team Member(s) | Deadline |
+|--------|--------------------------|----------|
+| **Set up project management:** Create GitHub repository and Trello board | AS, dK | 26-Feb-2025 |
+| **Establish initial codebase:** Push first commit | AS, dK | 26-Feb-2025 |
+| **Define project scope:** Document user stories and webpage functionalities | RT, JB | 27-Feb-2025 |
+| **Draft and finalize webpage functionalities** | JS, dK | 28-Feb-2025 |
