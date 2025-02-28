@@ -438,3 +438,33 @@ This setup ensures high performance, security, and accessibility across differen
 ### Functional Requirements:
 - AI chatbot to assist users with common queries and platform navigation.
 - Real-time responses to reduce dependency on human support.
+
+# Chapter 5: External Interfaces
+
+## 5.1 User Interface
+The SkillPro platform will provide a web-based interface designed for a smooth and intuitive user experience. The platform will be responsive and adaptable to both desktop and mobile devices, ensuring that users can access it efficiently from any device. The UI will support the following features:
+
+- **Login/Registration** screens for both students and instructors.
+- **Dashboard views** for instructors and students, displaying relevant content and actions.
+- **Course Browsing and Search** functionalities.
+- **Quiz Submission and Course Ratings** sections for students.
+- **Course Upload and Management** tools for instructors.
+- **Internal Chat** for communication among users (students, instructors, and admins).
+
+## 5.2 Hardware Interfaces
+The SkillPro platform will require robust hardware infrastructure to support its backend operations, especially for handling large amounts of data and video content. The required hardware includes:
+
+- **Servers** to host the platform, store course materials, videos, quizzes, and user data.
+- **Database Servers** to manage MySQL databases for user profiles, course details, and transactions.
+- **Content Delivery Network (CDN)** for efficiently streaming videos and delivering course content globally.
+
+## 5.3 Software Interfaces
+The platform will interface with several third-party and in-house software to provide a seamless experience for users:
+
+- **Payment Gateway Integration**: The platform will interface with popular payment gateways (e.g., Bkash, Nagad, Stripe) for handling payments for course purchases.
+- **Video Streaming Integration**: The platform will integrate with common video streaming solutions like YouTube, Vimeo, or custom-built solutions for video lectures.
+- **Authentication System**: The platform will integrate with authentication libraries such as OAuth for secure login, password resets, and account management.
+- **Email Service Providers**: The platform will use email services for sending OTPs, registration confirmation, and password reset emails. Integration with providers like SendGrid or Mailgun will be implemented.
+- **AI Chatbot Integration**: The platform will integrate with an AI-powered chatbot system for answering user queries related to courses, instructors, and general platform usage.
+
+---
