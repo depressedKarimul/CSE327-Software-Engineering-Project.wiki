@@ -27,7 +27,7 @@ Date: 28 February 2025
 
 ---
 
-© 2025 SkillPro Team, North South University.
+
 
 # Software Requirements Specification (SRS)
 
@@ -128,5 +128,5 @@ SkillPro aims to revolutionize online learning in Bangladesh and beyond, creatin
 
 ---
 
-© 2025 SkillPro Team, North South University.
+
 
