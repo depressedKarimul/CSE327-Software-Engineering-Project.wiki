@@ -204,5 +204,146 @@ The SkillPro platform will operate in the following environment:
 
 This setup ensures high performance, security, and accessibility across different platforms.
 
+# Chapter 3: Requirements
+
+## 3.1 Functional Requirements
+
+### User Authentication and Management
+
+#### 3.1.1 Instructor Registration and Approval
+**User Story:** As an Instructor, I want to register on the platform and wait for admin approval so that I can log in only after my registration is verified and approved.
+
+**Confirmation Criteria:**
+- Instructor must fill out a registration form with required details.
+- After submission, the system should show a message stating that approval is pending.
+- Instructor should not be able to log in until the admin approves their account.
+- Once approved, the instructor can access the login.
+
+#### 3.1.2 Admin Approval of Instructor Registration
+**User Story:** As an Admin, I want to review instructor registration requests and approve or reject them so that only verified instructors can access the system.
+
+**Confirmation Criteria:**
+- The admin should see a list of pending instructor registrations.
+- The admin should have an option to approve or reject each registration.
+- If approved, the instructor account will be able to log in.
+- If rejected, the instructor will be unable to log in.
+
+#### 3.1.3 Student Login
+**User Story:** As a Student, I want to log in to my account using my credentials so that I can access my dashboard and available resources.
+
+**Confirmation Criteria:**
+- The student must enter a valid username/email and password to log in.
+- If the credentials are correct, the student should be redirected to their dashboard.
+- If the credentials are incorrect, an error message should be displayed.
+- The system should provide a "Forgot Password" option to reset the password if needed.
+
+#### 3.1.4 Forgot Password
+**User Story:** As a User, I want to reset my password using the "Forget Password" option so that I can regain access to my account if I forget my password.
+
+**Confirmation Criteria:**
+- The user has to enter their registered email address to initiate the password reset process.
+- If the entered email matches an existing account, the system will send a One-Time Password (OTP) to the user's email.
+- The user must enter the received OTP to verify their identity and proceed with setting a new password.
+- If the entered email does not match any existing account, the system will display a warning message indicating that the email is incorrect.
+- The admin shall not be able to use the "Forget Password" option on the login page due to security reasons.
+
+---
+
+### Course Management
+
+#### 3.1.5 Instructor Course Upload
+**User Story:** As an Instructor, I want to upload course materials and video lectures online so that only enrolled students can access them for learning.
+
+**Confirmation Criteria:**
+- The instructor shall be able to upload course materials in various formats (PDF, DOCX, PPT, etc.).
+- The instructor shall be able to upload video lectures in supported formats (MP4).
+- The system shall allow the instructor to organize materials and videos by course and module.
+- The system shall ensure that only students who have purchased the course can access the uploaded content.
+- The system shall confirm a successful upload.
+- If the upload fails, the system shall notify the instructor with an error message and suggest retrying.
+
+#### 3.1.6 Course Purchase
+**User Story:** As a Student, I want to purchase a course online so that I can access the course content, including materials and video lectures, for learning.
+
+**Confirmation Criteria:**
+- The system shall allow users to browse available courses before purchasing.
+- The system shall provide details about the course, including price, instructor, and included video lectures.
+- The user shall be able to select a course and proceed to a secure payment gateway.
+- Upon successful payment, the system shall grant access to the purchased course, including materials and video lectures.
+- The system shall restrict access to course materials and video lectures unless the user has completed the purchase.
+- If the payment fails, the system shall notify the user and provide retry options.
+
+#### 3.1.7 Course Editing and Deletion
+**User Story:** As an Instructor, I want to edit and delete the courses I upload so that I can modify the course details or remove a course if necessary.
+
+**Confirmation Criteria:**
+- The system shall allow the instructor to edit the title of the courses they have uploaded.
+- The system shall allow the instructor to edit the description of the courses they have uploaded.
+- The system shall allow the instructor to replace or update the videos associated with the course.
+- The system shall allow the instructor to delete the courses they have uploaded.
+- The system shall save all changes made by the instructor and reflect the updated course details immediately.
+- The instructor shall be able to preview the changes before finalizing them.
+- The system shall ensure that only the instructor who uploaded the course can edit or delete it.
+- Upon deleting a course, all associated content (videos, descriptions, etc.) shall be permanently removed from the system.
+- The system shall prompt the instructor with a confirmation message before permanently deleting a course to avoid accidental deletions.
+
+---
+
+### Student Engagement and Assessment
+
+#### 3.1.8 Course Review and Ratings
+**User Story:** As a Student, I want to submit a review for the course I purchased, including a rating and text so that the instructor can receive feedback.
+
+**Confirmation Criteria:**
+- Student must provide a rating when submitting a review for a course.
+- Students must provide a written review explaining their rating, whether it is good or bad.
+
+#### 3.1.9 Quiz and Certification
+**User Story:** As an Instructor, I can upload a quiz for each course so that students can assess how much they have learned.
+
+**Confirmation Criteria:**
+- Instructors can upload a quiz for each course.
+- Students can take the quiz to assess their learning.
+- Each course will have its own dedicated quiz.
+
+**User Story:** As a Student, I can take a quiz for the course I enrolled in to earn a certificate.
+
+**Confirmation Criteria:**
+- Students must complete the quiz to earn a certificate.
+- Instructor can track participants in the quiz.
+- Instructor can view the marks obtained by each participant.
+- A certificate is awarded only after successfully completing the quiz.
+
+---
+
+### Communication and Search Features
+
+#### 3.1.10 Internal Chatting System
+**User Story:** As a User, I want to communicate with the admin, instructor, and students via an internal chatting system.
+
+**Confirmation Criteria:**
+- The system shall allow all users (admin, instructor, and students) to send and receive messages.
+- The system shall allow users to attach and send PDF and image files.
+- The system shall display notifications for new messages.
+- Users can search for specific messages or files.
+
+#### 3.1.11 Search Functionality
+**User Story:** As a User, I want to search for courses, instructors, and students quickly.
+
+**Confirmation Criteria:**
+- Users can search for courses using keywords.
+- Students can search for instructors by name or expertise.
+- Instructors can search for their enrolled students.
+- Admins can search for all users and courses.
+
+#### 3.1.12 AI Chatbot Integration
+**User Story:** As a User, I want to interact with an AI chatbot for quick responses.
+
+**Confirmation Criteria:**
+- The chatbot shall assist users with inquiries.
+- It will provide instant responses and log interactions for improvements.
+- If needed, it will offer the option to contact a human support agent.
+
+
 
 
