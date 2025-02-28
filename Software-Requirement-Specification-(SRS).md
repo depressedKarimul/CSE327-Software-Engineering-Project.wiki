@@ -468,3 +468,73 @@ The platform will interface with several third-party and in-house software to pr
 - **AI Chatbot Integration**: The platform will integrate with an AI-powered chatbot system for answering user queries related to courses, instructors, and general platform usage.
 
 ---
+# Chapter 6: Appendices
+
+## 6.1 Glossary
+
+- **Instructor**: A user role responsible for creating, managing, and teaching courses.
+- **Student**: A user role responsible for enrolling in and participating in courses.
+- **Admin**: A user role responsible for managing the platform, approving instructor registrations, and overseeing system operations.
+- **OTP (One-Time Password)**: A time-sensitive password sent to the user’s registered email for identity verification during password reset.
+
+## 6.2 Acronyms and Abbreviations
+
+- **UI**: User Interface
+- **UX**: User Experience
+- **SRS**: Software Requirements Specification
+- **PDF**: Portable Document Format
+- **MP4**: MPEG-4 Video
+- **OTP**: One-Time Password
+
+## 6.3 References
+
+1. *ISO/IEC 9126: Software Engineering — Product Quality*, International Organization for Standardization, 2001.
+2. *IEEE Standard 830-1998: IEEE Recommended Practice for Software Requirements Specifications*, IEEE, 1998.
+3. *HTML5 Web Storage*, W3C, 2014.
+
+## 6.4 Requirement Status Table
+
+| Requirement ID | Description | Status |
+|---------------|-------------|--------|
+| 3.1.1 | Instructor Registration and Approval | Pending |
+| 3.1.2 | Admin Approval of Instructor Registration | Pending |
+| 3.1.3 | Student Login | Pending |
+| 3.1.4 | Forgot Password | Pending |
+| 3.1.5 | Instructor Course Upload | Pending |
+| 3.1.6 | Course Purchase | Pending |
+| 3.1.7 | Course Editing and Deletion | Pending |
+| 3.1.8 | Course Review and Ratings | Pending |
+| 3.1.9 | Quiz and Certification | Pending |
+| 3.1.10 | Internal Chatting System | Pending |
+| 3.1.11 | Search Functionality | Pending |
+| 3.1.12 | AI Chatbot Assistance | Pending |
+
+## 6.5 System Architecture Diagrams
+
+- Include high-level system architecture diagrams that show how different modules (user authentication, course management, student engagement, etc.) interact within the system.
+
+## 6.6 User Interface Mockups
+
+- Provide mockups or wireframes of key user interfaces, such as:
+  - Instructor registration page
+  - Admin approval dashboard
+  - Student login page
+  - Course purchase page
+  - Chatting system interface
+
+## 6.7 Assumptions and Dependencies
+
+- The system assumes that all users will have internet access.
+- The course materials and videos will be uploaded in common formats like PDF, DOCX, PPT, and MP4.
+- Payment gateway integration will depend on external providers and APIs.
+
+## 6.8 Glossary of Course-Related Terms
+
+- **Module**: A segment or unit within a course containing related lessons or materials.
+- **Certification**: A document awarded to students after successfully completing a course or quiz.
+
+## 6.9 Additional Information
+
+- **Course Types**: Courses will be categorized based on topics such as programming, web development, and machine learning.
+- **Access Restrictions**: Only enrolled students will have access to the course materials and videos.
+- **File Types**: The system will support file uploads in the following formats: PDF, DOCX, PPT, MP4.
