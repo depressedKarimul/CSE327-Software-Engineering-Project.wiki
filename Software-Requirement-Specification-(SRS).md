@@ -128,5 +128,81 @@ SkillPro aims to revolutionize online learning in Bangladesh and beyond, creatin
 
 ---
 
+## Chapter 2: Overall Description
+SkillPro is a web-based e-learning platform designed to bridge the gap between aspiring learners and industry-relevant computer science skills. It is intended to provide structured, high-quality learning opportunities for both CS and non-CS students. The platform offers a combination of instructional content, interactive learning tools, and community engagement features to create a seamless learning experience.
+
+SkillPro operates as a standalone system but can integrate with external payment gateways, authentication services, and video hosting platforms. It is accessible across multiple devices and ensures a user-friendly interface with responsive design principles.
+
+## 2.1 Product Functions
+The SkillPro platform provides the following core functionalities:
+
+1. **User Authentication & Management**
+   - User registration (students, instructors, and admins)
+   - Role-based authentication (student, instructor, admin)
+   - Profile management (update personal details, change passwords, and delete accounts)
+   - Secure login/logout system with password recovery via email
+
+2. **Course Management**
+   - Course creation, editing, and deletion by instructors
+   - Uploading and organizing course materials (videos, PDFs, quizzes)
+   - Course approval system handled by the admin
+
+3. **Course Browsing & Enrollment**
+   - Course search using keywords, categories, and filters
+   - Course details page with syllabus, instructor bio, and ratings
+   - Enrollment system for free and paid courses
+
+4. **Learning System**
+   - Video player integration for online lessons
+   - Quiz and assessment system to test knowledge
+   - Certificate generation upon successful course completion
+
+5. **Payment & Transactions**
+   - Secure payment gateway integration (bKash, Nagad, etc.)
+   - Purchase history tracking and invoice generation
+
+6. **Community & Communication Features**
+   - Internal messaging system for students, instructors, and admins
+   - Course-specific discussion forums and Q&A sections
+   - AI chatbot for instant query resolution
+
+7. **Admin Panel**
+   - Instructor approval and management
+   - Course review and moderation
+   - User management and system analytics
+
+## 2.2 User Characteristics
+SkillPro is designed to cater to three primary user groups:
+- **Students:** Learners who enroll in courses, complete quizzes, and earn certifications.
+- **Instructors:** Subject matter experts who create, manage, and update course content.
+- **Admins:** Platform moderators responsible for user and content management.
+
+Users will have varied technical expertise, so the platform is designed with an intuitive UI to ensure ease of use across all skill levels.
+
+## 2.3 Constraints
+- The system must support concurrent access by thousands of users.
+- Secure authentication must be implemented to protect user data.
+- The payment gateway should comply with financial regulations.
+- Content should be optimized for web and mobile platforms.
+- The platform should support various file formats for course materials (PDF, DOCX, PPT, MP4, etc.).
+
+## 2.4 Assumptions & Dependencies
+- Users will have access to a stable internet connection.
+- Payment gateway APIs (bKash, Nagad) will remain functional and updated.
+- Instructors will provide accurate and quality content.
+- The AI chatbot will have sufficient training data to handle user queries effectively.
+
+## Operating Environment
+The SkillPro platform will operate in the following environment:
+- **Web-Based Application:** Accessible via modern web browsers (Chrome, Firefox, Edge, Safari).
+- **Supported Devices:** Desktop, laptop, tablet, and mobile devices (Android & iOS).
+- **Hosting Environment:** Deployed on Google Cloud Platform (GCP) for scalability and reliability.
+- **Database:** Uses MySQL/PostgreSQL for structured data storage.
+- **Programming Languages:** Backend in Python (FastAPI/Django), Frontend in React.js.
+- **Security Protocols:** SSL/TLS encryption for data transmission, OAuth 2.0 for authentication.
+- **Payment Integration:** Supports bKash, Nagad, and Stripe for transactions.
+
+This setup ensures high performance, security, and accessibility across different platforms.
+
 
 
