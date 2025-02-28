@@ -385,3 +385,56 @@ This setup ensures high performance, security, and accessibility across differen
 4. AI-generated responses in the chatbot should be logged and reviewed to improve accuracy.
 5. The platform should comply with local and international regulations, including GDPR for data privacy.
 
+
+# Chapter 4: System Features
+
+## 4.1 Feature 1: User Authentication
+**Description:** Users must be able to sign up, log in, and reset their passwords. Instructors require admin approval before accessing their accounts.
+
+### Functional Requirements:
+- Sign-up and login pages with email verification.
+- Admin approval process for instructor registration.
+- Password recovery system through email with OTP verification.
+- Restriction on admin password reset for security reasons.
+
+## 4.2 Course Management
+**Description:** Instructors will create and manage courses, and students can browse, enroll, and complete them. The system will support various formats for learning materials and quizzes.
+
+### Functional Requirements:
+- Course creation with videos (MP4), PDFs, and quizzes.
+- Student progress tracking and certificate generation upon successful quiz completion.
+- Course editing and deletion by the instructor.
+- Access control to ensure only enrolled students can view course content.
+- Course review and rating system for student feedback.
+
+## 4.3 Payment Integration
+**Description:** Users can purchase premium courses via Bkash or Nagad. The system ensures secure transactions and maintains purchase records.
+
+### Functional Requirements:
+- Secure payment gateway integration with Bkash and Nagad.
+- Order history and transaction tracking for students.
+- Restricted access to course content until payment is successfully completed.
+- Payment failure notifications and retry options.
+
+## 4.4 Student Engagement and Assessment
+**Description:** Students can interact with the course through quizzes, certifications, and feedback mechanisms to enhance learning outcomes.
+
+### Functional Requirements:
+- Quizzes for each course to evaluate student progress.
+- Certification generation upon successful quiz completion.
+- Course review and rating system for students to provide feedback.
+- Instructor access to quiz participation and student performance tracking.
+
+## 4.5 Communication and Search Features
+**Description:** The system includes a communication module for students, instructors, and admins to interact efficiently, along with a search feature for quick navigation.
+
+### Functional Requirements:
+- Internal chatting system to facilitate messaging and file sharing (PDFs, images).
+- Search functionality for finding courses, instructors, and students efficiently.
+
+## 4.6 AI Chatbot Integration
+**Description:** The platform integrates an AI-powered chatbot to provide instant assistance and support to users.
+
+### Functional Requirements:
+- AI chatbot to assist users with common queries and platform navigation.
+- Real-time responses to reduce dependency on human support.
