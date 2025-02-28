@@ -1,6 +1,6 @@
 # Software Requirements Specification (SRS)
 
-## Project: SkillPro - A Bangladeshi Product Renting System
+## Project: SkillPro - CS Knowledge Hub
 
 ### Prepared By:
 | Student ID  | Name |
