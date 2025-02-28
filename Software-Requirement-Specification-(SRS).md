@@ -345,5 +345,43 @@ This setup ensures high performance, security, and accessibility across differen
 - If needed, it will offer the option to contact a human support agent.
 
 
+# Non-Functional Requirements
 
+## 3.2 Non-Functional Requirements
+
+### 3.2.1 Performance Requirements
+1. The system shall support at least 10,000 concurrent users without performance degradation.
+2. Page load time shall not exceed 3 seconds under normal load conditions.
+3. Course video streaming shall support adaptive bitrate to ensure smooth playback based on the user's internet speed.
+4. The system should handle up to 1,000 transactions per minute without failures.
+5. API response time should be less than 500ms for 95% of requests.
+6. The system should have 99.9% uptime, ensuring continuous access to courses and services.
+
+### 3.2.2 Safety Requirements
+1. The platform should provide automatic backups every 24 hours to prevent data loss.
+2. The system must have a disaster recovery plan, allowing recovery within 2 hours in case of server failure.
+3. Instructors should be required to review and approve all uploaded course content to prevent misinformation.
+4. Course materials must be scanned for malware before being made available to users.
+
+### 3.2.3 Security Requirements
+1. The system shall use AES-256 encryption for storing user passwords and sensitive data.
+2. Users must enable two-factor authentication (2FA) for added security.
+3. All transactions must be processed via secure payment gateways (e.g., SSL/TLS encryption, PCI-DSS compliance).
+4. Users should only have access to content they have purchased or been assigned.
+5. The system shall enforce role-based access control (RBAC) to restrict admin, instructor, and student privileges.
+6. A session timeout of 30 minutes of inactivity should be implemented for security.
+
+### 3.2.4 Software Quality Attributes
+1. The system should be scalable, supporting future growth without requiring major architectural changes.
+2. The UI/UX should be designed for ease of use, with an intuitive interface for students, instructors, and admins.
+3. The system must be compatible with multiple devices and browsers, including Chrome, Firefox, Safari, and Edge.
+4. Error messages should be clear and actionable, helping users troubleshoot issues easily.
+5. The system should provide real-time analytics on student engagement, course progress, and platform usage.
+
+### 3.2.5 Business Rules
+1. Instructors must be verified by admins before they can publish courses.
+2. Students must complete at least 80% of a course and pass the quiz to receive a certification.
+3. Refunds shall be processed only if a student requests within 7 days of purchase and has completed less than 10% of the course.
+4. AI-generated responses in the chatbot should be logged and reviewed to improve accuracy.
+5. The platform should comply with local and international regulations, including GDPR for data privacy.
 
