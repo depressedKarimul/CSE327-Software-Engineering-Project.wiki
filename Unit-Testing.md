@@ -1,3 +1,24 @@
 # ✅ SkillPro – Unit Testing with PHPUnit
 
 ---
+
+## 🧪 Overview
+
+This guide demonstrates how to write and run unit tests using **PHPUnit** for the **SkillPro** platform. Unit testing ensures the reliability and stability of SkillPro’s core modules, including:
+
+- 🔐 User authentication (login, registration, password reset)
+- 🎓 Course browsing & purchasing
+- 💳 Payment integration
+- 🧑‍💼 Admin panel functionality
+- 🧵 Community features (forums, Q&A)
+- 📜 Certificate generation
+- 🛠️ Backend utilities and more
+
+PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unittest`, and supports:
+
+- Setup/teardown routines
+- Test suites
+- Assertion methods
+
+🔗 **Official site:** [https://phpunit.de](https://phpunit.de)
+
