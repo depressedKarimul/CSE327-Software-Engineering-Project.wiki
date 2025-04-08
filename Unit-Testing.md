@@ -38,15 +38,15 @@ PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unitt
 
 ## ⚙️ Installation & Running Tests
 
-### 1. Install PHPUnit via Composer:
+### 1. 🛠 Install PHPUnit via Composer:
 
 ```bash
 composer require --dev phpunit/phpunit
 
-### 2. 🚀 Run the test file:
+2. 🚀 Run the test file:
 
-```bash
 ./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/PasswordResetTest.php
+
 
 
 
