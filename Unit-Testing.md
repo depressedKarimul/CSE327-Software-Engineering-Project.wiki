@@ -43,4 +43,11 @@ PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unitt
 ```bash
 composer require --dev phpunit/phpunit
 
+### 2. 🚀 Run the test file:
+
+```bash
+./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/PasswordResetTest.php
+
+
+
 
