@@ -47,7 +47,35 @@ composer require --dev phpunit/phpunit
 
 ./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/PasswordResetTest.php
 
+---
 
+# PHPUnit Concepts
 
+## 📦 Core Concepts
+
+### 🔧 Test Fixture
+- Setup/teardown needed before/after tests
+- Example: Database mocks, temporary files
+- Uses `setUp()` and `tearDown()` methods
+
+### 📝 Test Case
+- A class that tests a specific unit of code
+- Extends `PHPUnit\Framework\TestCase`
+- Example: `PasswordResetTest` class for password reset functionality
+- Contains multiple test methods (prefixed with `test`)
+
+### 🗂 Test Suite
+- A collection of test cases that run together
+- Can be organized by:
+  - Feature (e.g., all authentication tests)
+  - Type (e.g., all unit tests)
+- Configured in `phpunit.xml`
+
+### 🏃 Test Runner
+- Command line tool (`phpunit`) that:
+  - Discovers tests
+  - Executes them
+  - Reports results
+- Supports various output formats (JUnit, TeamCity, etc.)
 
 
