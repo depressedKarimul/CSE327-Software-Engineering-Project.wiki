@@ -33,3 +33,14 @@ PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unitt
 ├── /vendor # Composer dependencies 
 ├── composer.json # Composer config file
 
+
+---
+
+## ⚙️ Installation & Running Tests
+
+### 1. Install PHPUnit via Composer:
+
+```bash
+composer require --dev phpunit/phpunit
+
+
