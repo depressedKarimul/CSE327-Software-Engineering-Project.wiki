@@ -42,7 +42,7 @@ PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unitt
 
 ```terminal
 $ composer require --dev phpunit/phpunit
-
+  ```
 # PHPUnit Concepts
 
 ## 📦 Core Concepts
