@@ -26,5 +26,10 @@ PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unitt
 
 ## 📁 Project Directory Structure
 
-/your-project-root ├── /src # Main PHP source code files ├── /tests # PHPUnit test files (create this folder) ├── /database # Database files ├── /vendor # Composer dependencies ├── composer.json # Composer config file
+/your-project-root 
+├── /src # Main PHP source code files 
+├── /tests # PHPUnit test files (create this folder) 
+├── /database # Database files
+├── /vendor # Composer dependencies 
+├── composer.json # Composer config file
 
