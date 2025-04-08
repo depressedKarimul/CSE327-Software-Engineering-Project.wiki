@@ -40,7 +40,7 @@ PHPUnit follows the **xUnit testing architecture**, similar to Python’s `unitt
 
 ### 1. 🛠 Install PHPUnit via Composer:
 
-```bash
+
 composer require --dev phpunit/phpunit
 
 2. 🚀 Run the test file:
