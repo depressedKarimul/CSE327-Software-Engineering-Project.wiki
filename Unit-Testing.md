@@ -1,3 +1,3 @@
-# ✅ SkillPro – Full Project Unit Testing with PHPUnit
+# ✅ SkillPro – Unit Testing with PHPUnit
 
 ---
