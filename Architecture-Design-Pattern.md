@@ -1,4 +1,5 @@
-![](arcdesignpattern.jpeg)# MVC Design Pattern and Its Application in Our Project
+![Pattern](arcdesignpattern.jpeg)
+# MVC Design Pattern and Its Application in Our Project
 
 ## What is MVC?
 
