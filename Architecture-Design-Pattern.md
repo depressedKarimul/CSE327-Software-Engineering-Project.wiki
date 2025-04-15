@@ -1,4 +1,4 @@
-# MVC Design Pattern and Its Application in Our Project
+![](arcdesignpattern.jpeg)# MVC Design Pattern and Its Application in Our Project
 
 ## What is MVC?
 
@@ -36,4 +36,4 @@ Consider the scenario where a user wants to search for available courses:
 1. **User Interaction (Frontend)**: The user enters search criteria and clicks the "search" button on the `index.php` page.
 2. **Controller Handling (Backend)**: The request is sent to the `search.php` file, which calls the appropriate Model functions to retrieve course data from the database.
 3. **Model Update (Backend)**: The `database.php` file processes the request and queries the database for matching courses.
-4. **Response (Frontend)**: The Controller returns the results to the `index.php` page, and the View updates to display the available courses based on the user’s search criteria.![](1e97aa11-b9c8-4382-8008-d30a9e1d29cb.jpeg)
+4. **Response (Frontend)**: The Controller returns the results to the `index.php` page, and the View updates to display the available courses based on the user’s search criteria.!
