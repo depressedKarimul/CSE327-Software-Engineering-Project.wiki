@@ -1,4 +1,5 @@
-![Pattern](arcdesignpattern.jpeg)
+![Pattern](https://github.com/depressedKarimul/CSE327-Software-Engineering-Project/blob/jihan/arcdesignpattern.jpeg)
+
 # MVC Design Pattern and Its Application in Our Project
 
 ## What is MVC?
