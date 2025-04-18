@@ -44,7 +44,7 @@ Here’s the development environment and toolset used for running unit tests in 
 To install dependencies and manage packages, we use [Composer](https://getcomposer.org/download/).
 
 
-### 1. 🛠 Install PHPUnit via Composer:
+###  🛠 Install PHPUnit via Composer:
 
 ```bash
 composer require --dev phpunit/phpunit
@@ -67,10 +67,13 @@ composer require --dev phpunit/phpunit
 
 
 
-### 2. 🚀 Run the test file:
+### 🚀 Run the test file:
+
+![Run PHPUnit Test Example](https://i.postimg.cc/HWSS1h5K/Screenshot-2025-04-18-174755.png)
+
 ```bash
-./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/PasswordResetTest.php
-```
+./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/yourtestfile.php 
+
 
 ---
 
