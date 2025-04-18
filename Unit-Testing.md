@@ -73,6 +73,7 @@ composer require --dev phpunit/phpunit
 ./vendor/bin/phpunit --bootstrap vendor/autoload.php tests/yourtestfile.php 
 ```
 
+### ✅ Output:
 
 ![Run PHPUnit Test Example](https://i.postimg.cc/HWSS1h5K/Screenshot-2025-04-18-174755.png)
 
