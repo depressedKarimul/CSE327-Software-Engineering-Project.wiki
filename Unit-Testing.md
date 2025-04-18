@@ -61,6 +61,7 @@ composer require --dev phpunit/phpunit
 ├── /vendor # Composer dependencies 
 ├── composer.json # Composer config file
 ```
+![Project Directory Structure](https://i.postimg.cc/6p4b0f8P/Screenshot-2025-04-18-174233.png)
 
 ---
 
