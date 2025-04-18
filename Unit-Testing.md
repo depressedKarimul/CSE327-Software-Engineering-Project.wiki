@@ -36,6 +36,17 @@ Support for test suites and modular organization
 🔗 Official Documentation: https://phpunit.de/
 
 ---
+## 🛠️ Tools & Setup
+
+Here’s the development environment and toolset used for running unit tests in the SkillPro project:
+
+- 🖥️ **Environment:** Local server with [XAMPP (Apache + MySQL + PHP)](https://www.apachefriends.org/index.html)
+- 💻 **Editor:** [Visual Studio Code (with PHP extensions)](https://code.visualstudio.com/)
+- 🔤 **Language:** PHP
+- 🧪 **Testing Framework:** PHPUnit
+- 🔢 **PHPUnit Version:** 11.5.17
+
+---
 
 ## 📁 Project Directory Structure
 
