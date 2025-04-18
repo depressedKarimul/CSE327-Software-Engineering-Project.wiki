@@ -47,6 +47,17 @@ Here’s the development environment and toolset used for running unit tests in 
 - 🔢 **PHPUnit Version:** 11.5.17
 
 ---
+## 📦 Installation
+
+To install dependencies and manage packages, we use [Composer](https://getcomposer.org/download/).
+
+
+### 1. 🛠 Install PHPUnit via Composer:
+
+```bash
+composer require --dev phpunit/phpunit
+```
+---
 
 ## 📁 Project Directory Structure
 
@@ -61,13 +72,7 @@ Here’s the development environment and toolset used for running unit tests in 
 
 ---
 
-## ⚙️ Installation & Running Tests
 
-### 1. 🛠 Install PHPUnit via Composer:
-
-```bash
-composer require --dev phpunit/phpunit
-```
 
 ### 2. 🚀 Run the test file:
 ```bash
