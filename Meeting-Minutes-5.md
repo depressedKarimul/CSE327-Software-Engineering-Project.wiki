@@ -19,6 +19,9 @@
 
 ## 📌 Task Allocation
 
-| Task                         | Assigned Member(s)        | Deadline      |
-|------------------------------|---------------------------|---------------|
-| Add Task Cards to Trello     | JS, RT, dK, JB, AS         | 16-Apr-2025   |
+
+| Task                                                     | Assigned Member(s)    | Deadline      |
+|----------------------------------------------------------|------------------------|---------------|
+| Apply perfectly modified coding standards in codebase    | All Members            | 17-Apr-2025   |
+| Start implementation based on updated standards          | All Members            | 17-Apr-2025   |
+
