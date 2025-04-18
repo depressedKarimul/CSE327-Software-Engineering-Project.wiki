@@ -1,4 +1,3 @@
-# 🛠️ Meeting Minutes 5
 
 # Meeting Summary
 
