@@ -31,6 +31,13 @@
 
 ## 📌 Task Allocation
 
-| Task                           | Assigned Member(s)    | Deadline     |
-|--------------------------------|-----------------------|--------------|
-| Add Task Cards to Trello       | JS, RT, dK, JB ,AS      | 16-Apr-2025  |
+## 📌 Task Allocation
+
+| Task                                               | Assigned Member(s)    | Deadline      |
+|----------------------------------------------------|------------------------|---------------|
+| Implement finalized database schema                | JB, JS, RT, dK, AS     | 16-Apr-2025   |
+| Apply revised coding standards during implementation | All Members           | 16-Apr-2025   |
+| Confirm photo upload is functioning in registration | JS, RT                | 16-Apr-2025   |
+| Implement assigned modules                         | JB, JS, RT, dK, AS     | 16-Apr-2025   |
+| Add task cards and updates to Trello               | JS, RT, dK, JB, AS     | 16-Apr-2025   |
+| Follow updated development schedule                | All Members           | 16-Apr-2025   |
