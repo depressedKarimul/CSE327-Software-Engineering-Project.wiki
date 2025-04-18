@@ -1,4 +1,4 @@
-# Coding Standard
+
 
 ## 1. Naming Convention
 
