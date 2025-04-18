@@ -80,33 +80,111 @@ composer require --dev phpunit/phpunit
 
 ---
 
-# PHPUnit Concepts
+## ✅ Best Practices for PHPUnit
 
-## 📦 Core Concepts
+Writing good unit tests means more than just checking if something works — it’s about making your codebase easier to trust, change, and scale. Follow these principles to write effective and maintainable tests.
 
-### 🔧 Test Fixture
-- Setup/teardown needed before/after tests
-- Example: Database mocks, temporary files
-- Uses `setUp()` and `tearDown()` methods
+---
 
-### 📝 Test Case
-- A class that tests a specific unit of code
-- Extends `PHPUnit\Framework\TestCase`
-- Example: `PasswordResetTest` class for password reset functionality
-- Contains multiple test methods (prefixed with `test`)
+### 1. 🔤 Follow Consistent Naming Conventions
 
-### 🗂 Test Suite
-- A collection of test cases that run together
-- Can be organized by:
-  - Feature (e.g., all authentication tests)
-  - Type (e.g., all unit tests)
-- Configured in `phpunit.xml`
+- Test classes should mirror the class they’re testing and end with `Test`.
+  - Example: `UserServiceTest` tests `UserService`
+- Method names should clearly describe the behavior being tested.
+  - Example: `testLoginFailsWithWrongPassword()`
 
-### 🏃 Test Runner
-- Command line tool (`phpunit`) that:
-  - Discovers tests
-  - Executes them
-  - Reports results
-- Supports various output formats (JUnit, TeamCity, etc.)
+---
+
+### 2. 📦 Keep Tests Small and Focused
+
+- Test **one behavior per method**
+- Avoid mixing unrelated assertions
+
+```php
+public function testAddReturnsCorrectSum() {
+    $calc = new Calculator();
+    $this->assertEquals(5, $calc->add(2, 3));
+}
+```
+###  3. 🧹 Use setUp() and tearDown() Wisely
+Use setUp() for shared initialization to reduce repetition.
+
+```php
+protected function setUp(): void {
+    $this->userService = new UserService();
+}
+
+```
+
+### 4. 🔄 Mock External Dependencies
+Mock services like mailers, databases, or APIs using PHPUnit’s built-in tools.
+
+```php
+$mailer = $this->createMock(Mailer::class);
+
+```
+5. 🧪 Test Both Success and Failure Scenarios
+Write tests for:
+
+- Valid input ("happy path")
+
+- Invalid input
+
+- Exceptions and edge cases
+
+6. 📁 Organize Test Files Logically
+- Mirror your source code folder structure inside tests/
+
+```php
+src/
+  User/
+    AuthService.php
+tests/
+  User/
+    AuthServiceTest.php
+
+
+```
+
+7. 🔐 Avoid Testing Private Methods Directly
+- Test private logic indirectly via public interfaces
+
+8. 📈 Use Code Coverage to Improve Quality
+- Generate coverage reports:
+
+```bash
+./vendor/bin/phpunit --coverage-html coverage/
+
+```
+
+
+- Focus on meaningful coverage (critical logic), not just 100%
+
+9. 📋 Use Data Providers for Repeated Inputs
+- Test a function against multiple datasets cleanly
+
+```php
+/**
+ * @dataProvider additionProvider
+ */
+public function testAdd($a, $b, $expected) {
+    $this->assertEquals($expected, $a + $b);
+}
+
+public function additionProvider() {
+    return [
+        [1, 2, 3],
+        [5, 5, 10],
+        [-1, 1, 0]
+    ];
+}
+
+
+```
+
+10. 🚫 Avoid Test Order Dependency
+- Each test must run independently.
+
+- One failing test shouldn't affect others.
 
 
