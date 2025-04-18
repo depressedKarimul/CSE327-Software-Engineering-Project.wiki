@@ -2,38 +2,30 @@
 
 ---
 
-🧪 Overview
+## 🧪 Overview
+
 This guide outlines how to write and execute unit tests using PHPUnit for the SkillPro platform. Unit testing ensures the correctness and stability of individual components throughout the application, enabling safer development and easier maintenance.
 
 Currently, unit testing is actively applied to the following core functionalities:
 
-🔐 User Authentication
+### 🔐 User Authentication
+- Registration  
+- Login  
+- Forgot Password  
+- Profile Update  
 
-Registration
-
-Login
-
-Forgot Password
-
-Profile Update
-
-🎓 Course Management
-
-Course Upload
-
-Quiz Upload
+### 🎓 Course Management
+- Course Upload  
+- Quiz Upload  
 
 PHPUnit is built on the xUnit architecture and provides a full suite of testing capabilities, including:
 
-Automated test discovery
+- Automated test discovery  
+- Setup and teardown routines for clean test environments  
+- Flexible assertion methods to validate behavior  
+- Support for test suites and modular organization  
 
-Setup and teardown routines for clean test environments
-
-Flexible assertion methods to validate behavior
-
-Support for test suites and modular organization
-
-🔗 Official Documentation: https://phpunit.de/
+🔗 **Official Documentation:** [https://phpunit.de/](https://phpunit.de/)
 
 ---
 ## 🛠️ Tools & Setup
